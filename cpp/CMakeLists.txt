@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.16)
+project(argus_bot LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+add_library(argus_bot STATIC src/detector.cpp)
+target_include_directories(argus_bot PUBLIC include)
