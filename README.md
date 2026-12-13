@@ -1,6 +1,6 @@
 # bot-detection — device fingerprinting + behavioral risk scoring
 
-> Part of the [Argus](../README.md) security family.
+> Part of the [Argus](https://github.com/Argus-Lib) security family.
 
 Combines device/browser coherence and interaction-timing signals into a 0–100
 **risk score** (higher = more bot-like). Every language lives in its own
@@ -63,7 +63,7 @@ Verified ports: **Node · Python · Go · Rust · PHP · Ruby**. Each must match
 - **Client signals are forgeable.** A determined bot can spoof `navigator`, timing, and trails. This raises the cost of convincing automation; it is not attestation.
 - **No device attestation** (Play Integrity / App Attest) — planned.
 - **Heuristic weights need tuning** per app; start in observe-only mode.
-- Pairs well with [`captcha`](../captcha/) (which already ships a behavioral scorer) and [`rate-limit`](../rate-limit/).
+- Pairs well with [`captcha`](https://github.com/Argus-Lib/captcha/) (which already ships a behavioral scorer) and [`rate-limit`](https://github.com/Argus-Lib/rate-limit/).
 
 ## License
 
