@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { createDetector } from "../src/detector.js";
 import { RiskTracker } from "../src/risk-store.js";
-import { MemoryStore } from "@argus/store";
+import { MemoryStore } from "@argus-lib/store";
 
 const det = createDetector();
 

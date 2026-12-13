@@ -1,4 +1,4 @@
-import { createStore, type KeyValueStore, type StoreFactoryOptions } from "@argus/store";
+import { createStore, type KeyValueStore, type StoreFactoryOptions } from "@argus-lib/store";
 import { createDetector, type Detector } from "./detector.js";
 import type { DetectionInput, DetectorOptions, RiskAssessment } from "./types.js";
 
